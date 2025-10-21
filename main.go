@@ -6,8 +6,8 @@ import (
 	_ "net/http/pprof"
 	"os"
 
-	"github.com/charmbracelet/crush/internal/cmd"
 	_ "github.com/joho/godotenv/autoload"
+	"github.com/kk-digital/kcg-crush/source/cmd"
 )
 
 func main() {

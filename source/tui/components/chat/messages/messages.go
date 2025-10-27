@@ -16,14 +16,14 @@ import (
 	"github.com/google/uuid"
 
 	"github.com/atotto/clipboard"
-	"github.com/kk-digital/kcg-crush/source/config"
-	"github.com/kk-digital/kcg-crush/source/message"
-	"github.com/kk-digital/kcg-crush/source/tui/components/anim"
-	"github.com/kk-digital/kcg-crush/source/tui/components/core"
-	"github.com/kk-digital/kcg-crush/source/tui/components/core/layout"
-	"github.com/kk-digital/kcg-crush/source/tui/exp/list"
-	"github.com/kk-digital/kcg-crush/source/tui/styles"
-	"github.com/kk-digital/kcg-crush/source/tui/util"
+	"github.com/bigdata5911/kcg-crush/source/config"
+	"github.com/bigdata5911/kcg-crush/source/message"
+	"github.com/bigdata5911/kcg-crush/source/tui/components/anim"
+	"github.com/bigdata5911/kcg-crush/source/tui/components/core"
+	"github.com/bigdata5911/kcg-crush/source/tui/components/core/layout"
+	"github.com/bigdata5911/kcg-crush/source/tui/exp/list"
+	"github.com/bigdata5911/kcg-crush/source/tui/styles"
+	"github.com/bigdata5911/kcg-crush/source/tui/util"
 )
 
 // CopyKey is the key binding for copying message content to the clipboard.

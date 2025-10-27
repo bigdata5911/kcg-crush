@@ -11,7 +11,7 @@ import (
 	"time"
 
 	"github.com/charmbracelet/log/v2"
-	"github.com/kk-digital/kcg-crush/source/config"
+	"github.com/bigdata5911/kcg-crush/source/config"
 	"github.com/nxadm/tail"
 	"github.com/spf13/cobra"
 )

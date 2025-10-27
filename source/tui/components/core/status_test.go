@@ -6,7 +6,7 @@ import (
 	"testing"
 
 	"github.com/charmbracelet/x/exp/golden"
-	"github.com/kk-digital/kcg-crush/source/tui/components/core"
+	"github.com/bigdata5911/kcg-crush/source/tui/components/core"
 )
 
 func TestStatus(t *testing.T) {

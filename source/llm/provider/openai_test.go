@@ -11,8 +11,8 @@ import (
 	"time"
 
 	"github.com/charmbracelet/catwalk/pkg/catwalk"
-	"github.com/kk-digital/kcg-crush/source/config"
-	"github.com/kk-digital/kcg-crush/source/message"
+	"github.com/bigdata5911/kcg-crush/source/config"
+	"github.com/bigdata5911/kcg-crush/source/message"
 	"github.com/openai/openai-go"
 	"github.com/openai/openai-go/option"
 )

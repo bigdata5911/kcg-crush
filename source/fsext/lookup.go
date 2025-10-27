@@ -6,7 +6,7 @@ import (
 	"os"
 	"path/filepath"
 
-	"github.com/kk-digital/kcg-crush/source/home"
+	"github.com/bigdata5911/kcg-crush/source/home"
 )
 
 // Lookup searches for a target files or directories starting from dir

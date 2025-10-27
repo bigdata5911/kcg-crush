@@ -5,8 +5,8 @@ import (
 	"log/slog"
 	"time"
 
-	"github.com/kk-digital/kcg-crush/source/config"
-	"github.com/kk-digital/kcg-crush/source/lsp"
+	"github.com/bigdata5911/kcg-crush/source/config"
+	"github.com/bigdata5911/kcg-crush/source/lsp"
 )
 
 // initLSPClients initializes LSP clients.

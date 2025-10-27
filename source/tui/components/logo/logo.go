@@ -11,7 +11,7 @@ import (
 	"github.com/charmbracelet/lipgloss/v2"
 	"github.com/charmbracelet/x/ansi"
 	"github.com/charmbracelet/x/exp/slice"
-	"github.com/kk-digital/kcg-crush/source/tui/styles"
+	"github.com/bigdata5911/kcg-crush/source/tui/styles"
 )
 
 // letterform represents a letterform. It can be stretched horizontally by

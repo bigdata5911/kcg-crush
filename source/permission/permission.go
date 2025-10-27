@@ -9,8 +9,8 @@ import (
 	"sync"
 
 	"github.com/google/uuid"
-	"github.com/kk-digital/kcg-crush/source/csync"
-	"github.com/kk-digital/kcg-crush/source/pubsub"
+	"github.com/bigdata5911/kcg-crush/source/csync"
+	"github.com/bigdata5911/kcg-crush/source/pubsub"
 )
 
 var ErrorPermissionDenied = errors.New("permission denied")

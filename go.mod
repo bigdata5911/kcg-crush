@@ -1,4 +1,4 @@
-module github.com/kk-digital/kcg-crush
+module github.com/bigdata5911/kcg-crush
 
 go 1.25.0
 

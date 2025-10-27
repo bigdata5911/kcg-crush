@@ -1,8 +1,8 @@
 package provider
 
 import (
-	"github.com/kk-digital/kcg-crush/source/config"
-	"github.com/kk-digital/kcg-crush/source/log"
+	"github.com/bigdata5911/kcg-crush/source/config"
+	"github.com/bigdata5911/kcg-crush/source/log"
 	"github.com/openai/openai-go"
 	"github.com/openai/openai-go/azure"
 	"github.com/openai/openai-go/option"

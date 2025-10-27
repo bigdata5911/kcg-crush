@@ -9,9 +9,9 @@ import (
 	"github.com/charmbracelet/bubbles/v2/textinput"
 	tea "github.com/charmbracelet/bubbletea/v2"
 	"github.com/charmbracelet/lipgloss/v2"
-	"github.com/kk-digital/kcg-crush/source/tui/components/dialogs"
-	"github.com/kk-digital/kcg-crush/source/tui/styles"
-	"github.com/kk-digital/kcg-crush/source/tui/util"
+	"github.com/bigdata5911/kcg-crush/source/tui/components/dialogs"
+	"github.com/bigdata5911/kcg-crush/source/tui/styles"
+	"github.com/bigdata5911/kcg-crush/source/tui/util"
 )
 
 const (

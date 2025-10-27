@@ -5,8 +5,8 @@ import (
 	"log/slog"
 	"strings"
 
-	"github.com/kk-digital/kcg-crush/source/config"
-	"github.com/kk-digital/kcg-crush/source/log"
+	"github.com/bigdata5911/kcg-crush/source/config"
+	"github.com/bigdata5911/kcg-crush/source/log"
 	"google.golang.org/genai"
 )
 

@@ -7,8 +7,8 @@ import (
 	tea "github.com/charmbracelet/bubbletea/v2"
 	"github.com/charmbracelet/lipgloss/v2"
 	"github.com/charmbracelet/x/ansi"
-	"github.com/kk-digital/kcg-crush/source/tui/styles"
-	"github.com/kk-digital/kcg-crush/source/tui/util"
+	"github.com/bigdata5911/kcg-crush/source/tui/styles"
+	"github.com/bigdata5911/kcg-crush/source/tui/util"
 )
 
 type StatusCmp interface {

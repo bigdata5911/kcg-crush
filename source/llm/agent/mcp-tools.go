@@ -16,13 +16,13 @@ import (
 	"sync"
 	"time"
 
-	"github.com/kk-digital/kcg-crush/source/config"
-	"github.com/kk-digital/kcg-crush/source/csync"
-	"github.com/kk-digital/kcg-crush/source/home"
-	"github.com/kk-digital/kcg-crush/source/llm/tools"
-	"github.com/kk-digital/kcg-crush/source/permission"
-	"github.com/kk-digital/kcg-crush/source/pubsub"
-	"github.com/kk-digital/kcg-crush/source/version"
+	"github.com/bigdata5911/kcg-crush/source/config"
+	"github.com/bigdata5911/kcg-crush/source/csync"
+	"github.com/bigdata5911/kcg-crush/source/home"
+	"github.com/bigdata5911/kcg-crush/source/llm/tools"
+	"github.com/bigdata5911/kcg-crush/source/permission"
+	"github.com/bigdata5911/kcg-crush/source/pubsub"
+	"github.com/bigdata5911/kcg-crush/source/version"
 	"github.com/modelcontextprotocol/go-sdk/mcp"
 )
 

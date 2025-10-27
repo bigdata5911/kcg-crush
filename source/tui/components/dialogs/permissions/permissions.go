@@ -11,13 +11,13 @@ import (
 	tea "github.com/charmbracelet/bubbletea/v2"
 	"github.com/charmbracelet/lipgloss/v2"
 	"github.com/charmbracelet/x/ansi"
-	"github.com/kk-digital/kcg-crush/source/fsext"
-	"github.com/kk-digital/kcg-crush/source/llm/tools"
-	"github.com/kk-digital/kcg-crush/source/permission"
-	"github.com/kk-digital/kcg-crush/source/tui/components/core"
-	"github.com/kk-digital/kcg-crush/source/tui/components/dialogs"
-	"github.com/kk-digital/kcg-crush/source/tui/styles"
-	"github.com/kk-digital/kcg-crush/source/tui/util"
+	"github.com/bigdata5911/kcg-crush/source/fsext"
+	"github.com/bigdata5911/kcg-crush/source/llm/tools"
+	"github.com/bigdata5911/kcg-crush/source/permission"
+	"github.com/bigdata5911/kcg-crush/source/tui/components/core"
+	"github.com/bigdata5911/kcg-crush/source/tui/components/dialogs"
+	"github.com/bigdata5911/kcg-crush/source/tui/styles"
+	"github.com/bigdata5911/kcg-crush/source/tui/util"
 )
 
 type PermissionAction string

@@ -6,8 +6,8 @@ import (
 	"log/slog"
 
 	"github.com/charmbracelet/x/powernap/pkg/lsp/protocol"
-	"github.com/kk-digital/kcg-crush/source/config"
-	"github.com/kk-digital/kcg-crush/source/lsp/util"
+	"github.com/bigdata5911/kcg-crush/source/config"
+	"github.com/bigdata5911/kcg-crush/source/lsp/util"
 )
 
 // HandleWorkspaceConfiguration handles workspace configuration requests

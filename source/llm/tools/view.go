@@ -12,9 +12,9 @@ import (
 	"strings"
 	"unicode/utf8"
 
-	"github.com/kk-digital/kcg-crush/source/csync"
-	"github.com/kk-digital/kcg-crush/source/lsp"
-	"github.com/kk-digital/kcg-crush/source/permission"
+	"github.com/bigdata5911/kcg-crush/source/csync"
+	"github.com/bigdata5911/kcg-crush/source/lsp"
+	"github.com/bigdata5911/kcg-crush/source/permission"
 )
 
 //go:embed view.md

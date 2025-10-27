@@ -18,10 +18,10 @@ import (
 	"github.com/anthropics/anthropic-sdk-go/option"
 	"github.com/anthropics/anthropic-sdk-go/vertex"
 	"github.com/charmbracelet/catwalk/pkg/catwalk"
-	"github.com/kk-digital/kcg-crush/source/config"
-	"github.com/kk-digital/kcg-crush/source/llm/tools"
-	"github.com/kk-digital/kcg-crush/source/log"
-	"github.com/kk-digital/kcg-crush/source/message"
+	"github.com/bigdata5911/kcg-crush/source/config"
+	"github.com/bigdata5911/kcg-crush/source/llm/tools"
+	"github.com/bigdata5911/kcg-crush/source/log"
+	"github.com/bigdata5911/kcg-crush/source/message"
 )
 
 // Pre-compiled regex for parsing context limit errors.

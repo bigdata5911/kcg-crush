@@ -14,7 +14,7 @@ import (
 
 	"github.com/charmbracelet/catwalk/pkg/catwalk"
 	"github.com/charmbracelet/catwalk/pkg/embedded"
-	"github.com/kk-digital/kcg-crush/source/home"
+	"github.com/bigdata5911/kcg-crush/source/home"
 )
 
 type ProviderClient interface {

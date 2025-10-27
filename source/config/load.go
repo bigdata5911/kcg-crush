@@ -17,11 +17,11 @@ import (
 
 	"github.com/charmbracelet/catwalk/pkg/catwalk"
 	powernapConfig "github.com/charmbracelet/x/powernap/pkg/config"
-	"github.com/kk-digital/kcg-crush/source/csync"
-	"github.com/kk-digital/kcg-crush/source/env"
-	"github.com/kk-digital/kcg-crush/source/fsext"
-	"github.com/kk-digital/kcg-crush/source/home"
-	"github.com/kk-digital/kcg-crush/source/log"
+	"github.com/bigdata5911/kcg-crush/source/csync"
+	"github.com/bigdata5911/kcg-crush/source/env"
+	"github.com/bigdata5911/kcg-crush/source/fsext"
+	"github.com/bigdata5911/kcg-crush/source/home"
+	"github.com/bigdata5911/kcg-crush/source/log"
 )
 
 const defaultCatwalkURL = "https://catwalk.charm.sh"

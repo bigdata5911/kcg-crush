@@ -15,10 +15,10 @@ import (
 	powernap "github.com/charmbracelet/x/powernap/pkg/lsp"
 	"github.com/charmbracelet/x/powernap/pkg/lsp/protocol"
 	"github.com/charmbracelet/x/powernap/pkg/transport"
-	"github.com/kk-digital/kcg-crush/source/config"
-	"github.com/kk-digital/kcg-crush/source/csync"
-	"github.com/kk-digital/kcg-crush/source/fsext"
-	"github.com/kk-digital/kcg-crush/source/home"
+	"github.com/bigdata5911/kcg-crush/source/config"
+	"github.com/bigdata5911/kcg-crush/source/csync"
+	"github.com/bigdata5911/kcg-crush/source/fsext"
+	"github.com/bigdata5911/kcg-crush/source/home"
 )
 
 type Client struct {

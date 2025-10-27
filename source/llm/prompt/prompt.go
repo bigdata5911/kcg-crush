@@ -6,10 +6,10 @@ import (
 	"strings"
 	"sync"
 
-	"github.com/kk-digital/kcg-crush/source/config"
-	"github.com/kk-digital/kcg-crush/source/csync"
-	"github.com/kk-digital/kcg-crush/source/env"
-	"github.com/kk-digital/kcg-crush/source/home"
+	"github.com/bigdata5911/kcg-crush/source/config"
+	"github.com/bigdata5911/kcg-crush/source/csync"
+	"github.com/bigdata5911/kcg-crush/source/env"
+	"github.com/bigdata5911/kcg-crush/source/home"
 )
 
 type PromptID string

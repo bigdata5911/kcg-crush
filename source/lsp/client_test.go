@@ -4,8 +4,8 @@ import (
 	"context"
 	"testing"
 
-	"github.com/kk-digital/kcg-crush/source/config"
-	"github.com/kk-digital/kcg-crush/source/env"
+	"github.com/bigdata5911/kcg-crush/source/config"
+	"github.com/bigdata5911/kcg-crush/source/env"
 )
 
 func TestClient(t *testing.T) {

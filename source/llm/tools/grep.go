@@ -18,7 +18,7 @@ import (
 	"sync"
 	"time"
 
-	"github.com/kk-digital/kcg-crush/source/fsext"
+	"github.com/bigdata5911/kcg-crush/source/fsext"
 )
 
 // regexCache provides thread-safe caching of compiled regex patterns

@@ -5,9 +5,9 @@ import (
 	"encoding/json"
 	"fmt"
 
-	"github.com/kk-digital/kcg-crush/source/llm/tools"
-	"github.com/kk-digital/kcg-crush/source/message"
-	"github.com/kk-digital/kcg-crush/source/session"
+	"github.com/bigdata5911/kcg-crush/source/llm/tools"
+	"github.com/bigdata5911/kcg-crush/source/message"
+	"github.com/bigdata5911/kcg-crush/source/session"
 )
 
 type agentTool struct {

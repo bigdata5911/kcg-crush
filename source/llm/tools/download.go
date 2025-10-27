@@ -12,7 +12,7 @@ import (
 	"strings"
 	"time"
 
-	"github.com/kk-digital/kcg-crush/source/permission"
+	"github.com/bigdata5911/kcg-crush/source/permission"
 )
 
 type DownloadParams struct {

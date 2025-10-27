@@ -6,8 +6,8 @@ import (
 	"strings"
 	"time"
 
-	"github.com/kk-digital/kcg-crush/source/env"
-	"github.com/kk-digital/kcg-crush/source/shell"
+	"github.com/bigdata5911/kcg-crush/source/env"
+	"github.com/bigdata5911/kcg-crush/source/shell"
 )
 
 type VariableResolver interface {

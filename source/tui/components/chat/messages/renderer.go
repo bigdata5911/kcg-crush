@@ -9,13 +9,13 @@ import (
 	"github.com/charmbracelet/lipgloss/v2"
 	"github.com/charmbracelet/lipgloss/v2/tree"
 	"github.com/charmbracelet/x/ansi"
-	"github.com/kk-digital/kcg-crush/source/ansiext"
-	"github.com/kk-digital/kcg-crush/source/fsext"
-	"github.com/kk-digital/kcg-crush/source/llm/agent"
-	"github.com/kk-digital/kcg-crush/source/llm/tools"
-	"github.com/kk-digital/kcg-crush/source/tui/components/core"
-	"github.com/kk-digital/kcg-crush/source/tui/highlight"
-	"github.com/kk-digital/kcg-crush/source/tui/styles"
+	"github.com/bigdata5911/kcg-crush/source/ansiext"
+	"github.com/bigdata5911/kcg-crush/source/fsext"
+	"github.com/bigdata5911/kcg-crush/source/llm/agent"
+	"github.com/bigdata5911/kcg-crush/source/llm/tools"
+	"github.com/bigdata5911/kcg-crush/source/tui/components/core"
+	"github.com/bigdata5911/kcg-crush/source/tui/highlight"
+	"github.com/bigdata5911/kcg-crush/source/tui/styles"
 )
 
 // responseContextHeight limits the number of lines displayed in tool output

@@ -5,7 +5,7 @@ import (
 
 	tea "github.com/charmbracelet/bubbletea/v2"
 	"github.com/charmbracelet/lipgloss/v2"
-	"github.com/kk-digital/kcg-crush/source/tui/util"
+	"github.com/bigdata5911/kcg-crush/source/tui/util"
 )
 
 type DialogID string

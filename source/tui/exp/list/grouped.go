@@ -4,9 +4,9 @@ import (
 	"slices"
 
 	tea "github.com/charmbracelet/bubbletea/v2"
-	"github.com/kk-digital/kcg-crush/source/csync"
-	"github.com/kk-digital/kcg-crush/source/tui/components/core/layout"
-	"github.com/kk-digital/kcg-crush/source/tui/util"
+	"github.com/bigdata5911/kcg-crush/source/csync"
+	"github.com/bigdata5911/kcg-crush/source/tui/components/core/layout"
+	"github.com/bigdata5911/kcg-crush/source/tui/util"
 )
 
 type Group[T Item] struct {

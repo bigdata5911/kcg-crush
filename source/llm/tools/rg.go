@@ -8,7 +8,7 @@ import (
 	"strings"
 	"sync"
 
-	"github.com/kk-digital/kcg-crush/source/log"
+	"github.com/bigdata5911/kcg-crush/source/log"
 )
 
 var getRg = sync.OnceValue(func() string {

@@ -15,7 +15,7 @@ import (
 	"github.com/charmbracelet/lipgloss/v2"
 	"github.com/lucasb-eyer/go-colorful"
 
-	"github.com/kk-digital/kcg-crush/source/csync"
+	"github.com/bigdata5911/kcg-crush/source/csync"
 )
 
 const (

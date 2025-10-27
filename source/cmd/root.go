@@ -17,12 +17,12 @@ import (
 	"github.com/charmbracelet/lipgloss/v2"
 	"github.com/charmbracelet/x/exp/charmtone"
 	"github.com/charmbracelet/x/term"
-	"github.com/kk-digital/kcg-crush/source/app"
-	"github.com/kk-digital/kcg-crush/source/config"
-	"github.com/kk-digital/kcg-crush/source/db"
-	"github.com/kk-digital/kcg-crush/source/event"
-	"github.com/kk-digital/kcg-crush/source/tui"
-	"github.com/kk-digital/kcg-crush/source/version"
+	"github.com/bigdata5911/kcg-crush/source/app"
+	"github.com/bigdata5911/kcg-crush/source/config"
+	"github.com/bigdata5911/kcg-crush/source/db"
+	"github.com/bigdata5911/kcg-crush/source/event"
+	"github.com/bigdata5911/kcg-crush/source/tui"
+	"github.com/bigdata5911/kcg-crush/source/version"
 	"github.com/spf13/cobra"
 )
 

@@ -9,7 +9,7 @@ import (
 	"github.com/alecthomas/chroma/v2/styles"
 	"github.com/charmbracelet/x/ansi"
 	"github.com/charmbracelet/x/exp/golden"
-	"github.com/kk-digital/kcg-crush/source/tui/exp/diffview"
+	"github.com/bigdata5911/kcg-crush/source/tui/exp/diffview"
 )
 
 //go:embed testdata/TestDefault.before

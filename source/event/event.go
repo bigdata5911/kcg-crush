@@ -8,7 +8,7 @@ import (
 	"reflect"
 	"runtime"
 
-	"github.com/kk-digital/kcg-crush/source/version"
+	"github.com/bigdata5911/kcg-crush/source/version"
 	"github.com/posthog/posthog-go"
 )
 

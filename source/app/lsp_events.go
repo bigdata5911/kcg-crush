@@ -5,9 +5,9 @@ import (
 	"maps"
 	"time"
 
-	"github.com/kk-digital/kcg-crush/source/csync"
-	"github.com/kk-digital/kcg-crush/source/lsp"
-	"github.com/kk-digital/kcg-crush/source/pubsub"
+	"github.com/bigdata5911/kcg-crush/source/csync"
+	"github.com/bigdata5911/kcg-crush/source/lsp"
+	"github.com/bigdata5911/kcg-crush/source/pubsub"
 )
 
 // LSPEventType represents the type of LSP event

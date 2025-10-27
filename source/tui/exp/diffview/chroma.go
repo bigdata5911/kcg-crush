@@ -8,7 +8,7 @@ import (
 
 	"github.com/alecthomas/chroma/v2"
 	"github.com/charmbracelet/lipgloss/v2"
-	"github.com/kk-digital/kcg-crush/source/ansiext"
+	"github.com/bigdata5911/kcg-crush/source/ansiext"
 )
 
 var _ chroma.Formatter = chromaFormatter{}

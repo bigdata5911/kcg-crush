@@ -10,11 +10,11 @@ import (
 	"github.com/charmbracelet/lipgloss/v2"
 	"github.com/charmbracelet/x/ansi"
 
-	"github.com/kk-digital/kcg-crush/source/config"
-	"github.com/kk-digital/kcg-crush/source/fsext"
-	"github.com/kk-digital/kcg-crush/source/history"
-	"github.com/kk-digital/kcg-crush/source/tui/components/core"
-	"github.com/kk-digital/kcg-crush/source/tui/styles"
+	"github.com/bigdata5911/kcg-crush/source/config"
+	"github.com/bigdata5911/kcg-crush/source/fsext"
+	"github.com/bigdata5911/kcg-crush/source/history"
+	"github.com/bigdata5911/kcg-crush/source/tui/components/core"
+	"github.com/bigdata5911/kcg-crush/source/tui/styles"
 )
 
 // FileHistory represents a file history with initial and latest versions.

@@ -13,7 +13,7 @@ import (
 
 	md "github.com/JohannesKaufmann/html-to-markdown"
 	"github.com/PuerkitoBio/goquery"
-	"github.com/kk-digital/kcg-crush/source/permission"
+	"github.com/bigdata5911/kcg-crush/source/permission"
 )
 
 type FetchParams struct {

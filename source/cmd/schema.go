@@ -5,7 +5,7 @@ import (
 	"fmt"
 
 	"github.com/invopop/jsonschema"
-	"github.com/kk-digital/kcg-crush/source/config"
+	"github.com/bigdata5911/kcg-crush/source/config"
 	"github.com/spf13/cobra"
 )
 

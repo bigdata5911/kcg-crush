@@ -13,7 +13,7 @@ import (
 	"github.com/charmbracelet/glamour/v2/ansi"
 	"github.com/charmbracelet/lipgloss/v2"
 	"github.com/charmbracelet/x/exp/charmtone"
-	"github.com/kk-digital/kcg-crush/source/tui/exp/diffview"
+	"github.com/bigdata5911/kcg-crush/source/tui/exp/diffview"
 	"github.com/lucasb-eyer/go-colorful"
 	"github.com/rivo/uniseg"
 )

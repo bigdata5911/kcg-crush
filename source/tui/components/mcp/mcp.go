@@ -5,10 +5,10 @@ import (
 
 	"github.com/charmbracelet/lipgloss/v2"
 
-	"github.com/kk-digital/kcg-crush/source/config"
-	"github.com/kk-digital/kcg-crush/source/llm/agent"
-	"github.com/kk-digital/kcg-crush/source/tui/components/core"
-	"github.com/kk-digital/kcg-crush/source/tui/styles"
+	"github.com/bigdata5911/kcg-crush/source/config"
+	"github.com/bigdata5911/kcg-crush/source/llm/agent"
+	"github.com/bigdata5911/kcg-crush/source/tui/components/core"
+	"github.com/bigdata5911/kcg-crush/source/tui/styles"
 )
 
 // RenderOptions contains options for rendering MCP lists.

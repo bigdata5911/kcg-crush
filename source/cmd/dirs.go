@@ -7,7 +7,7 @@ import (
 	"github.com/charmbracelet/lipgloss/v2"
 	"github.com/charmbracelet/lipgloss/v2/table"
 	"github.com/charmbracelet/x/term"
-	"github.com/kk-digital/kcg-crush/source/config"
+	"github.com/bigdata5911/kcg-crush/source/config"
 	"github.com/spf13/cobra"
 )
 

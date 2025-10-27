@@ -7,10 +7,10 @@ import (
 
 	tea "github.com/charmbracelet/bubbletea/v2"
 	"github.com/charmbracelet/catwalk/pkg/catwalk"
-	"github.com/kk-digital/kcg-crush/source/config"
-	"github.com/kk-digital/kcg-crush/source/tui/exp/list"
-	"github.com/kk-digital/kcg-crush/source/tui/styles"
-	"github.com/kk-digital/kcg-crush/source/tui/util"
+	"github.com/bigdata5911/kcg-crush/source/config"
+	"github.com/bigdata5911/kcg-crush/source/tui/exp/list"
+	"github.com/bigdata5911/kcg-crush/source/tui/styles"
+	"github.com/bigdata5911/kcg-crush/source/tui/util"
 )
 
 type listModel = list.FilterableGroupList[list.CompletionItem[ModelOption]]

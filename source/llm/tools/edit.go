@@ -11,13 +11,13 @@ import (
 	"strings"
 	"time"
 
-	"github.com/kk-digital/kcg-crush/source/csync"
-	"github.com/kk-digital/kcg-crush/source/diff"
-	"github.com/kk-digital/kcg-crush/source/fsext"
-	"github.com/kk-digital/kcg-crush/source/history"
+	"github.com/bigdata5911/kcg-crush/source/csync"
+	"github.com/bigdata5911/kcg-crush/source/diff"
+	"github.com/bigdata5911/kcg-crush/source/fsext"
+	"github.com/bigdata5911/kcg-crush/source/history"
 
-	"github.com/kk-digital/kcg-crush/source/lsp"
-	"github.com/kk-digital/kcg-crush/source/permission"
+	"github.com/bigdata5911/kcg-crush/source/lsp"
+	"github.com/bigdata5911/kcg-crush/source/permission"
 )
 
 type EditParams struct {

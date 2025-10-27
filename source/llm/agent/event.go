@@ -3,9 +3,9 @@ package agent
 import (
 	"time"
 
-	"github.com/kk-digital/kcg-crush/source/config"
-	"github.com/kk-digital/kcg-crush/source/event"
-	"github.com/kk-digital/kcg-crush/source/llm/provider"
+	"github.com/bigdata5911/kcg-crush/source/config"
+	"github.com/bigdata5911/kcg-crush/source/event"
+	"github.com/bigdata5911/kcg-crush/source/llm/provider"
 )
 
 func (a *agent) eventPromptSent(sessionID string) {

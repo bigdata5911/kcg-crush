@@ -9,7 +9,7 @@ import (
 	"sync/atomic"
 	"time"
 
-	"github.com/kk-digital/kcg-crush/source/event"
+	"github.com/bigdata5911/kcg-crush/source/event"
 	"gopkg.in/natefinch/lumberjack.v2"
 )
 

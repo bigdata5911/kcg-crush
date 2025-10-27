@@ -12,10 +12,10 @@ import (
 
 	"github.com/charmbracelet/catwalk/pkg/catwalk"
 	"github.com/google/uuid"
-	"github.com/kk-digital/kcg-crush/source/config"
-	"github.com/kk-digital/kcg-crush/source/llm/tools"
-	"github.com/kk-digital/kcg-crush/source/log"
-	"github.com/kk-digital/kcg-crush/source/message"
+	"github.com/bigdata5911/kcg-crush/source/config"
+	"github.com/bigdata5911/kcg-crush/source/llm/tools"
+	"github.com/bigdata5911/kcg-crush/source/log"
+	"github.com/bigdata5911/kcg-crush/source/message"
 	"google.golang.org/genai"
 )
 

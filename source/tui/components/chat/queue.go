@@ -5,7 +5,7 @@ import (
 	"strings"
 
 	"github.com/charmbracelet/lipgloss/v2"
-	"github.com/kk-digital/kcg-crush/source/tui/styles"
+	"github.com/bigdata5911/kcg-crush/source/tui/styles"
 )
 
 func queuePill(queue int, t *styles.Theme) string {

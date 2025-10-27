@@ -7,7 +7,7 @@ import (
 	"os"
 
 	_ "github.com/joho/godotenv/autoload"
-	"github.com/kk-digital/kcg-crush/source/cmd"
+	"github.com/bigdata5911/kcg-crush/source/cmd"
 )
 
 func main() {

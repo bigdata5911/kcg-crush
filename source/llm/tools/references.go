@@ -16,8 +16,8 @@ import (
 	"strings"
 
 	"github.com/charmbracelet/x/powernap/pkg/lsp/protocol"
-	"github.com/kk-digital/kcg-crush/source/csync"
-	"github.com/kk-digital/kcg-crush/source/lsp"
+	"github.com/bigdata5911/kcg-crush/source/csync"
+	"github.com/bigdata5911/kcg-crush/source/lsp"
 )
 
 type ReferencesParams struct {

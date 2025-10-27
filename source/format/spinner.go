@@ -8,8 +8,8 @@ import (
 
 	tea "github.com/charmbracelet/bubbletea/v2"
 	"github.com/charmbracelet/x/ansi"
-	"github.com/kk-digital/kcg-crush/source/tui/components/anim"
-	"github.com/kk-digital/kcg-crush/source/tui/styles"
+	"github.com/bigdata5911/kcg-crush/source/tui/components/anim"
+	"github.com/bigdata5911/kcg-crush/source/tui/styles"
 )
 
 // Spinner wraps the bubbles spinner for non-interactive mode

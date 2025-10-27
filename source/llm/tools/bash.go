@@ -10,9 +10,9 @@ import (
 	"strings"
 	"time"
 
-	"github.com/kk-digital/kcg-crush/source/config"
-	"github.com/kk-digital/kcg-crush/source/permission"
-	"github.com/kk-digital/kcg-crush/source/shell"
+	"github.com/bigdata5911/kcg-crush/source/config"
+	"github.com/bigdata5911/kcg-crush/source/permission"
+	"github.com/bigdata5911/kcg-crush/source/shell"
 )
 
 type BashParams struct {

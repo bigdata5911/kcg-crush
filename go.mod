@@ -1,4 +1,4 @@
-module github.com/charmbracelet/crush
+module github.com/kk-digital/kcg-crush
 
 go 1.25.0
 
